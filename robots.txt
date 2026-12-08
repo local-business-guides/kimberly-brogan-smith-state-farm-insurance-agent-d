@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/sitemap.xml
+Sitemap: https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/news-sitemap.xml

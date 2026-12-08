@@ -27,6 +27,9 @@
 - [best car insurance in denver for local drivers](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/best-car-insurance-in-denver/): Review auto coverage choices with help finding best car insurance in denver. Get guidance for your needs in Denver and call Kimberly's office today.
 - [car insurance near me for Denver drivers](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/car-insurance-near-me/): Get clear help with car insurance near me in Denver. Bring your questions to a local State Farm agent and call Kimberly Brogan Smith today.
 
+## Newsroom
+- [Kimberly Brogan Smith Shares Car Insurance Information for Englewood Drivers](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/news/2026-12-08-kimberly-brogan-smith-shares-car-insurance/): The Denver agency published a guide on car insurance in Englewood, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Car Insurance Englewood Co in Denver, Colorado](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/): Talk through auto and other insurance needs with our Englewood office serving Denver, Colorado. Call +1303-798-5594.
 - [About Kimberly Brogan Smith - State Farm](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/about/): About Kimberly Brogan Smith - State Farm Insurance Agent, Denver.
@@ -34,4 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/kimberly-brogan-smith-state-farm-insurance-agent-d/news/rss.xml)
 - [Main resource site](https://kimberly-brogan-smith-insurance.localwebsites.chatgpt.site)
